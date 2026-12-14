@@ -13,6 +13,7 @@
       try {
         var url = new URL(a.getAttribute("href"), location.href);
         incoming.forEach(function (v, k) {
+          if (k === "fv") return;
           if (url.searchParams.has(k)) url.searchParams.set(k, v);
           else url.searchParams.append(k, v);
         });

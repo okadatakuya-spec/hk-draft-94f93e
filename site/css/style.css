@@ -131,6 +131,8 @@ mark {
 }
 
 /* ===== FV ===== */
+.fvv { display: none; }
+.fv-a .fvv.fv--a, .fv-b .fvv.fv--b, .fv-c .fvv.fv--c { display: block; }
 .fv { background: var(--white); padding-bottom: 28px; }
 .fv__media { position: relative; }
 .fv .ph--fv { aspect-ratio: 390 / 430 !important; }
