@@ -37,6 +37,14 @@ th{background:#f8eaee;color:var(--deep);white-space:nowrap}
 .fv div{background:var(--bg);border-radius:10px;padding:12px;font-size:13px}
 .fv b{display:block;color:var(--deep)}
 .fv img{width:100%;border-radius:8px;margin:6px 0;display:block}
+.ask{border:2px solid var(--main)!important}
+.ask ol{padding-left:0;list-style:none;counter-reset:q}
+.ask ol li{counter-increment:q;position:relative;padding:10px 12px 10px 44px;border:1px solid var(--line);border-radius:8px;margin:8px 0;background:#fff}
+.ask ol li::before{content:counter(q);position:absolute;left:12px;top:10px;width:22px;height:22px;border-radius:50%;background:var(--main);color:#fff;font-weight:800;font-size:12px;text-align:center;line-height:22px}
+.ask ol.b li::before{background:var(--deep)}
+.ask li b{display:block}
+.ask li small{display:block;color:var(--sub);font-size:12px}
+.ask .must{display:inline-block;background:#b0244a;color:#fff;font-size:11px;font-weight:700;border-radius:4px;padding:0 6px;margin-left:6px}
 .phone{position:sticky;top:16px}
 .switch{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px;justify-content:center}
 .switch button{border:1px solid var(--main);background:#fff;color:var(--main);border-radius:999px;padding:4px 12px;font-size:12px;font-weight:700;cursor:pointer}
@@ -55,6 +63,27 @@ th{background:#f8eaee;color:var(--deep);white-space:nowrap}
 </div></header>
 <main>
 <div class="doc">
+
+<section class="ask">
+ <h2>ご確認のお願い</h2>
+ <p><b>12/15（火）中</b>にご回答いただけると、12/17（木）に初版を納品できます。各項目は「OK」または修正内容のみでかまいません。</p>
+ <h3>A. 構成案へのフィードバック</h3>
+ <ol>
+  <li><b>FVはどれで納品しますか？（A／B／C）</b>推奨はA（価格・お得感）です。理由は「4. FV 3パターン」をご覧ください。<small>ご回答例：「Aで」「Bの見出しでAの0円カード」など、組み合わせのご指定も可能です</small></li>
+  <li><b>ページ全体の流れ（「3. ページ全体の流れ」）はこのままでよいですか？</b><small>追加したい要素・削りたい要素・順番の入れ替えがあればお知らせください</small></li>
+  <li><b>訴求の強さ・表現で気になる箇所はありますか？</b><small>「もっと強く」「この言い回しはNG」など、該当箇所の文言を添えていただけると確実です</small></li>
+  <li><b>症例（Meta版）の4件はこの選定でよいですか？</b><small>ご提供素材から若年層の症例を中心に選んでいます。差し替えたい症例があればお知らせください</small></li>
+  <li><b>TikTok版は症例を掲載せず「3つのポイント」に差し替える形でよいですか？</b><small>TikTokの広告ポリシーがランディングページでのBefore/Afterを禁止しているための対応です（「5. 媒体別の2版」）</small></li>
+ </ol>
+ <h3>B. ご支給・事実確認</h3>
+ <ol class="b">
+  <li><b>運営者情報・PR表記の正式な文面<span class="must">配信前に必須</span></b><small>現在は仮でTCB表記です。レギュレーション上、記事LPの運営者をTCBとすることはできません</small></li>
+  <li><b>GTMのコンテナID、DeepTrack×AFADの計測URL・パラメータ<span class="must">配信前に必須</span></b><small>差し込み箇所は用意済みです。いただければ即日反映します</small></li>
+  <li><b>配信期間中、TVCMは放映中ですか？（はい／いいえ）</b><small>「いいえ」の場合は「全国展開する業界大手」に変更します</small></li>
+  <li><b>施術料以外の費用（麻酔・お薬・保護テープなど）はかかりますか？</b><small>かかる場合は「0円〜」の注釈に追記します</small></li>
+  <li><b>症例に添える「問い合わせ先」はどう表示すればよいですか？</b><small>医療広告ガイドラインでは症例に問い合わせ先の併記が必要ですが、記事LP内にTCBの情報を載せられないルールとの兼ね合いをご指示ください</small></li>
+ </ol>
+</section>
 
 <section>
  <h2>1. 目的とKPI</h2>
@@ -111,7 +140,7 @@ th{background:#f8eaee;color:var(--deep);white-space:nowrap}
 
 <section>
  <h2>4. FV 3パターン</h2>
- <p>本文は共通で、FVのみURLで切り替えます。広告側の訴求軸とセットで配信いただくことを想定しています。</p>
+ <p>本文は共通で、FVのみ異なります。3案からご選択いただいた1案で納品します（右側のプロトタイプで切り替えてご確認いただけます）。</p>
  <div class="fv">
   <div><b>A：価格・お得感</b><img src="../site/images/fv-a.jpg" alt="FV-A用の人物画像">「ほくろ除去が クーポン適用で0円〜」<br>サブ：初回来院限定25,000円OFFクーポン／自分のほくろがいくらか、無料カウンセリングで確認できます<br><small>受け皿：価格訴求の広告</small></div>
   <div><b>B：大手の安心感・実績</b><img src="../site/images/fv-b.jpg" alt="FV-B用の人物画像">「気になるほくろ、TCBで相談しよう。」＋0円〜<br>サブ：2025年度来院数100万人以上※／日本形成外科学会専門医が在籍／全国展開・全院駅チカ<br><small>受け皿：ブランド・安心訴求の広告</small></div>
@@ -132,7 +161,7 @@ th{background:#f8eaee;color:var(--deep);white-space:nowrap}
   <tr><td>根拠</td><td>美容医療の広告は18歳以上への配信と、否定的な自己認識を使わないことが条件</td><td>広告ポリシー（Misleading and false content・2026年11月更新）が、広告本体とランディングページの双方でBefore/Afterの効果比較を禁止</td></tr>
   <tr><td>共通の対応</td><td colspan="2">容姿の劣等性を示す質問・表現は使わない／0円〜の条件を同じ画面内に表示／広告とLPの割引額を一致させる（25,000円OFF）</td></tr>
  </table>
- <div class="warn">納品はMeta版・TikTok版の2ファイルです。FV 3パターンは各ファイルに内蔵し、広告のリンク先URLの末尾に <b>?fv=a</b>／<b>?fv=b</b>／<b>?fv=c</b> を付けて切り替えます（指定なしはA）。TikTok版のファイルには症例画像を一切含めません。</div>
+ <div class="warn">納品はMeta版・TikTok版の各1ファイルです（FVはご選択いただいた1案）。TikTok版のファイルには症例画像を一切含めません。</div>
 </section>
 
 <section>
@@ -160,15 +189,7 @@ th{background:#f8eaee;color:var(--deep);white-space:nowrap}
   <li>院数は「全国展開」、クリニック名は「TCB東京中央美容外科」、専門医は「日本形成外科学会専門医」のみ表記</li>
   <li>注釈は10px以上・黒文字。「※本ページは広告です」はページ最上部に通常の注釈より大きく表示</li>
  </ul>
- <h3>ご確認・ご支給をお願いしたい事項</h3>
- <table>
-  <tr><th>#</th><th>内容</th><th>影響</th></tr>
-  <tr><td>1</td><td>運営者情報・PR表記の正式な文面（現在は仮でTCB表記。レギュレーション上、運営者をTCBとすることはできません）</td><td><b>配信前に必須</b></td></tr>
-  <tr><td>2</td><td>GTMコンテナコード、DeepTrack×AFADの計測URL・パラメータ</td><td>配信前に必須（差し込み箇所は用意済み）</td></tr>
-  <tr><td>3</td><td>配信期間中にTVCMが放映中か（放映中でなければ「全国展開する業界大手」に変更）</td><td>表現の確定</td></tr>
-  <tr><td>4</td><td>施術料以外の費用（麻酔・お薬・保護テープ等）の有無（ある場合は0円〜の注釈に追記）</td><td>表現の確定</td></tr>
-  <tr><td>5</td><td>症例の限定解除における「問い合わせ先」の表示方法（記事LP内にTCBの情報を掲載できないルールとの兼ね合い）</td><td>表現の確定</td></tr>
- </table>
+ <p style="margin-top:8px">ご確認・ご支給をお願いしたい事項は、ページ冒頭の「ご確認のお願い」にまとめています。</p>
 </section>
 
 <section>
