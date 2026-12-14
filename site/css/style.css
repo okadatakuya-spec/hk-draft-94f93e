@@ -135,9 +135,9 @@ mark {
 .fv-a .fvv.fv--a, .fv-b .fvv.fv--b, .fv-c .fvv.fv--c { display: block; }
 .fv { background: var(--white); padding-bottom: 28px; }
 .fv__media { position: relative; }
-.fv .ph--fv { aspect-ratio: 390 / 430 !important; }
-.fv--a .ph--fv { aspect-ratio: 390 / 345 !important; }
-.fv--b .ph--fv { aspect-ratio: 390 / 378 !important; }
+.fv .ph--fv { aspect-ratio: 390 / 412 !important; }
+.fv--a .ph--fv { aspect-ratio: 390 / 325 !important; }
+.fv--b .ph--fv { aspect-ratio: 390 / 368 !important; }
 .fv--a .ph--fv img { object-position: 62% 30%; }
 .fv--b .ph--fv img { object-position: 50% 86%; }
 .fv--c .ph--fv img { object-position: 60% 35%; }
@@ -321,6 +321,27 @@ mark {
   stroke-linejoin: round;
 }
 .cta__sub { margin-top: 12px; font-size: 12px; color: var(--ink-2); line-height: 1.5; }
+
+.cta__wrap { position: relative; }
+.cta--limit { margin-top: 34px; }
+.fv .cta--limit { margin-top: 22px; }
+.cta--limit::before { display: none; }
+.cta__limit {
+  display: inline-block;
+  background: var(--rose-deep);
+  color: var(--white);
+  font-size: 12px;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: .03em;
+  padding: 5px 12px;
+  border-radius: 999px;
+  border: 2px solid var(--white);
+  white-space: nowrap;
+}
+.cta__wrap > .cta__limit { position: absolute; top: -13px; left: 50%; transform: translateX(-50%); z-index: 2; box-shadow: 0 2px 8px rgba(184, 31, 85, .25); }
+.cta__note { margin-top: 6px; }
+.cta__limit--sticky { font-size: 10.5px; padding: 3px 8px; border-width: 0; vertical-align: 2px; }
 
 /* ===== §3 計算 ===== */
 .calc { display: flex; flex-direction: column; align-items: stretch; }
@@ -699,8 +720,8 @@ mark {
   padding: 7px 12px calc(10px + env(safe-area-inset-bottom));
   text-align: center;
 }
-.sticky__offer { font-size: 13px; font-weight: 700; line-height: 1.3; }
-.sticky__offer strong { color: var(--rose); font-size: 17px; margin-left: 4px; }
+.sticky__offer { font-size: 12.5px; font-weight: 700; line-height: 1.3; display: flex; justify-content: center; align-items: center; gap: 6px; flex-wrap: wrap; }
+.sticky__offer strong { color: var(--rose); font-size: 16px; margin-left: 3px; }
 .sticky__note { font-size: 10px; line-height: 1.45; margin: 2px 0 7px; }
 .cta__btn--sticky { min-height: 56px; font-size: 16.5px; box-shadow: 0 4px 0 #a8164a; }
 

@@ -68,7 +68,7 @@ th{background:#f8eaee;color:var(--deep);white-space:nowrap}
  <h2>ご確認のお願い</h2>
  <h3>A. 構成案へのフィードバック</h3>
  <ol>
-  <li><b>FVはどれで納品しますか？（A／B／C）</b>推奨はA（価格・お得感）です。理由は「4. FV 3パターン」をご覧ください。<small>ご回答例：「Aで」「Bの見出しでAの0円カード」など、組み合わせのご指定も可能です</small></li>
+  <li><b>Meta版のFVはどれで納品しますか？（A／B／C）</b>推奨はA（価格・お得感）です。理由は「4. FV 3パターン」をご覧ください。<small>ご回答例：「Aで」「Bの見出しでAの0円カード」など、組み合わせのご指定も可能です</small></li>
   <li><b>ページ全体の流れ（「3. ページ全体の流れ」）はこのままでよいですか？</b><small>追加したい要素・削りたい要素・順番の入れ替えがあればお知らせください</small></li>
   <li><b>訴求の強さ・表現で気になる箇所はありますか？</b><small>「もっと強く」「この言い回しはNG」など、該当箇所の文言を添えていただけると確実です</small></li>
   <li><b>症例（Meta版）の4件はこの選定でよいですか？</b><small>ご提供素材から若年層の症例を中心に選んでいます。差し替えたい症例があればお知らせください</small></li>
@@ -111,7 +111,7 @@ th{background:#f8eaee;color:var(--deep);white-space:nowrap}
   <li>FV直下に予約ボタン。価格に反応した瞬間に進めるように</li>
   <li>任意回答の2問チェック。選んだ不安への答えがその場で開き、直下に予約ボタン</li>
   <li>予約ボタンは5か所＋追従ボタン。文言は全箇所「無料カウンセリングを予約する」で統一し、「次の画面でお近くのクリニックを選べます」を添えて遷移先の1問目（地域選択）へ自然につなぐ</li>
-  <li>後押しは期間限定ではなく、ほくろ除去で許可されている「各院・毎日先着10名までのご契約」で</li>
+  <li>後押しは期間限定ではなく、ほくろ除去で許可されている「各院・毎日先着10名まで」をFV・最終・追従の予約ボタンに表示し、ボタン下に「ご予約はお早めに」を添える</li>
  </ul>
  <h3>レギュレーション上、使わない表現</h3>
  <p style="font-size:12px;color:var(--sub)">期間限定・カウントダウン・予約殺到などの緊急訴求／プレゼント・経路限定の特典表現／根拠のない市場価格との比較・具体的な院数／交通費補助（5万円以上のご契約が条件のため、0円〜を主軸にする本LPでは誤認のおそれ）／容姿の劣等性を示す質問</p>
@@ -156,11 +156,12 @@ th{background:#f8eaee;color:var(--deep);white-space:nowrap}
  <h2>5. 媒体別の2版（Meta版／TikTok版）</h2>
  <table>
   <tr><th>項目</th><th>Meta版</th><th>TikTok版</th></tr>
+  <tr><td>FV</td><td>A／B／Cからご選択の1案</td><td>A（価格・お得感）</td></tr>
   <tr><td>症例Before/After</td><td>掲載（§2に1件、§7に3件）</td><td>不掲載。「TCBのほくろ除去 3つのポイント」に差し替え</td></tr>
   <tr><td>根拠</td><td>美容医療の広告は18歳以上への配信と、否定的な自己認識を使わないことが条件</td><td>広告ポリシー（Misleading and false content・2026年11月更新）が、広告本体とランディングページの双方でBefore/Afterの効果比較を禁止</td></tr>
   <tr><td>共通の対応</td><td colspan="2">容姿の劣等性を示す質問・表現は使わない／0円〜の条件を同じ画面内に表示／広告とLPの割引額を一致させる（25,000円OFF）</td></tr>
  </table>
- <div class="warn">納品はMeta版・TikTok版の各1ファイルです（FVはご選択いただいた1案）。TikTok版のファイルには症例画像を一切含めません。</div>
+ <div class="warn">納品はMeta版・TikTok版の各1ファイルです。FVはMeta版がご選択いただいた1案、TikTok版はA（価格・お得感）です。TikTok版のファイルには症例画像を一切含めません。</div>
 </section>
 
 <section>
@@ -218,9 +219,7 @@ th{background:#f8eaee;color:var(--deep);white-space:nowrap}
   <button type="button" data-src="../site/meta.html?fv=a" aria-pressed="true">Meta A</button>
   <button type="button" data-src="../site/meta.html?fv=b" aria-pressed="false">Meta B</button>
   <button type="button" data-src="../site/meta.html?fv=c" aria-pressed="false">Meta C</button>
-  <button type="button" data-src="../site/tiktok.html?fv=a" aria-pressed="false">TikTok A</button>
-  <button type="button" data-src="../site/tiktok.html?fv=b" aria-pressed="false">TikTok B</button>
-  <button type="button" data-src="../site/tiktok.html?fv=c" aria-pressed="false">TikTok C</button>
+  <button type="button" data-src="../site/tiktok.html?fv=a" aria-pressed="false">TikTok</button>
  </div>
  <div class="frame"><iframe id="proto" src="../site/meta.html?fv=a" title="プロトタイプ"></iframe></div>
  <p>プロトタイプ（暫定）。ボタンは遷移先に移動します</p>
