@@ -586,6 +586,19 @@ mark {
 .merit li::before { content: ""; position: absolute; left: 2px; top: .7em; width: 8px; height: 8px; border-radius: 50%; background: var(--petal); }
 .acc--method .note { margin-top: 6px; }
 
+.order {
+  margin-top: 22px;
+  background: var(--white);
+  border: 1.5px solid var(--petal);
+  border-radius: 12px;
+  padding: 18px 16px 16px;
+  text-align: center;
+}
+.order__lead { font-size: 13px; font-weight: 700; color: var(--rose); letter-spacing: .04em; }
+.order__h { font-family: var(--serif); font-weight: 700; font-size: 22px; line-height: 1.4; color: var(--rose-deep); margin-top: 2px; }
+.order__img { position: relative; margin-top: 12px; border-radius: 8px; overflow: hidden; }
+.order__body { margin-top: 12px; font-size: 14.5px; line-height: 1.8; text-align: left; }
+
 /* ===== §9 流れ ===== */
 .flow { counter-reset: s; position: relative; display: grid; gap: 10px; }
 .flow__step {
